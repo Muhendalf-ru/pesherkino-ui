@@ -1,0 +1,21 @@
+// Центрирование блока
+@mixin center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Текст по центру
+@mixin text-center {
+  text-align: center;
+}
+
+// Скругленные кнопки
+@mixin rounded($radius: 8px) {
+  border-radius: $radius;
+}
+
+// Тень
+@mixin shadow($color: rgba(0, 0, 0, 0.1), $x: 0px, $y: 2px, $blur: 8px) {
+  box-shadow: $x $y $blur $color;
+}

@@ -1,0 +1,20 @@
+// Light theme
+$theme-light-background: #ffffff;
+$theme-light-text: #111827;
+$theme-light-primary: #4f46e5;
+
+// Dark theme
+$theme-dark-background: #1f2937;
+$theme-dark-text: #f9fafb;
+$theme-dark-primary: #6366f1;
+
+// Использование
+body.theme-light {
+  background-color: $theme-light-background;
+  color: $theme-light-text;
+}
+
+body.theme-dark {
+  background-color: $theme-dark-background;
+  color: $theme-dark-text;
+}
